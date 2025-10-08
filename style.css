@@ -1,0 +1,37 @@
+#analytics {
+    background-color: #2a7b8b;
+}
+#footer {
+    background-color: #333333;
+}
+
+.footer-nav {
+    list-style: none;
+     padding-left: 10px;
+}
+.footer-nav li {
+    border-bottom: 1px solid #484848;
+    padding-bottom: 4px;
+    margin-bottom: 6px;
+}
+.footer-nav li a {
+    text-decoration: none;
+    color: gray;
+    transition: all .5s ease;
+}
+.footer-nav li a:hover {
+    color: white;
+}
+.lahore {
+    background-color: rgb(31, 28, 28);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.lahore p {
+    color: azure;
+}
+#footerr{
+    box-shadow: 0px 0px 5px white   ;
+}
